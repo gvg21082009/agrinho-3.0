@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroSmart 2026</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>🌱 AgroSmart 2026</h1>
+    <p>Ferramenta completa para pequenos agricultores</p>
+</header>
+
+<div class="container">
+
+<!-- Calculadora de Lucro -->
+<section class="card">
+<h2>💰 Calculadora de Lucro</h2>
+<input type="number" id="receita" placeholder="Receita (R$)">
+<input type="number" id="gasto" placeholder="Gastos (R$)">
+<button onclick="calcularLucro()">Calcular</button>
+<h3 id="lucro"></h3>
+</section>
+
+<!-- Controle de Gastos -->
+<section class="card">
+<h2>📋 Controle de Gastos</h2>
+<input type="text" id="descricao" placeholder="Descrição">
+<input type="number" id="valor" placeholder="Valor (R$)">
+<button onclick="adicionarGasto()">Adicionar</button>
+<ul id="listaGastos"></ul>
+</section>
+
+<!-- Controle de Irrigação -->
+<section class="card">
+<h2>💧 Controle de Irrigação</h2>
+<input type="number" id="umidade" placeholder="Umidade do solo (%)">
+<button onclick="verificarIrrigacao()">Verificar</button>
+<h3 id="resultadoIrrigacao"></h3>
+</section>
+
+<!-- Calendário Agrícola -->
+<section class="card">
+<h2>📅 Calendário Agrícola</h2>
+<select id="mes">
+<option>Janeiro</option><option>Fevereiro</option><option>Março</option>
+<option>Abril</option><option>Maio</option><option>Junho</option>
+<option>Julho</option><option>Agosto</option><option>Setembro</option>
+<option>Outubro</option><option>Novembro</option><option>Dezembro</option>
+</select>
+<button onclick="consultarPlantio()">Consultar</button>
+<p id="plantio"></p>
+</section>
+
+<!-- Dicas Sustentáveis -->
+<section class="card">
+<h2>🌿 Dicas Sustentáveis</h2>
+<button onclick="gerarDica()">Mostrar Dica</button>
+<p id="dica"></p>
+</section>
+
+<!-- Produção Mensal -->
+<section class="card">
+<h2>📊 Produção Mensal</h2>
+<input type="number" id="producao" placeholder="Produção em toneladas">
+<button onclick="registrarProducao()">Registrar</button>
+<canvas id="grafico"></canvas>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 AgroSmart | Ferramenta Educativa para Agricultores</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
